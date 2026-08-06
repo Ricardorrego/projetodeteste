@@ -1,0 +1,10 @@
+target/
+allure-results/
+evidencias/
+.allure/
+
+*.log
+.classpath
+.project
+.settings/
+.vscode/

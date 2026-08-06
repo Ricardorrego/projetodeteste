@@ -1,0 +1,74 @@
+name: API Tests
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: Smoke Tests
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '11'
+          cache: maven
+
+      - name: Run smoke tests
+        run: |
+          chmod +x mvnw
+          ./mvnw test -Psmoke
+
+  regression:
+    name: Regression Tests
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '11'
+          cache: maven
+
+      - name: Run regression tests
+        run: |
+          chmod +x mvnw
+          ./mvnw test -Pregressao
+
+      - name: Install Allure CLI
+        if: always() && hashFiles('target/allure-results/**') != ''
+        run: |
+          curl --fail --location --silent --show-error \
+            --output allure.tgz \
+            https://github.com/allure-framework/allure2/releases/download/2.24.0/allure-2.24.0.tgz
+          tar --extract --gzip --file allure.tgz
+
+      - name: Generate Allure report
+        if: always() && hashFiles('target/allure-results/**') != ''
+        run: |
+          ./allure-2.24.0/bin/allure generate target/allure-results --single-file --clean -o evidencias/allure-report
+          pwsh -File scripts/fix-allure-report-attachments.ps1 -ReportPath evidencias/allure-report/index.html
+
+      - name: Upload Allure report
+        if: always() && hashFiles('evidencias/allure-report/index.html') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-report
+          path: evidencias/allure-report/index.html
+          if-no-files-found: error
