@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.CucumberTest" time="10.058" tests="15" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Automacao\projetodeteste\target\test-classes;C:\Automacao\projetodeteste\target\classes;C:\Users\ricar\.m2\repository\io\rest-assured\rest-assured\5.4.0\rest-assured-5.4.0.jar;C:\Users\ricar\.m2\repository\org\apache\groovy\groovy\4.0.16\groovy-4.0.16.jar;C:\Users\ricar\.m2\repository\org\apache\groovy\groovy-xml\4.0.16\groovy-xml-4.0.16.jar;C:\Users\ricar\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\ricar\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\ricar\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\ricar\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\ricar\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\ricar\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\ricar\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\ricar\.m2\repository\io\rest-assured\json-path\5.4.0\json-path-5.4.0.jar;C:\Users\ricar\.m2\repository\org\apache\groovy\groovy-json\4.0.16\groovy-json-4.0.16.jar;C:\Users\ricar\.m2\repository\io\rest-assured\rest-assured-common\5.4.0\rest-assured-common-5.4.0.jar;C:\Users\ricar\.m2\repository\io\rest-assured\xml-path\5.4.0\xml-path-5.4.0.jar;C:\Users\ricar\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\ricar\.m2\repository\io\rest-assured\json-schema-validator\5.4.0\json-schema-validator-5.4.0.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\json-schema-validator\2.2.14\json-schema-validator-2.2.14.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\jackson-coreutils-equivalence\1.0\jackson-coreutils-equivalence-1.0.jar;C:\Users\ricar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.11.0\jackson-databind-2.11.0.jar;C:\Users\ricar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.11.0\jackson-annotations-2.11.0.jar;C:\Users\ricar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.11.0\jackson-core-2.11.0.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\jackson-coreutils\2.0\jackson-coreutils-2.0.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\msg-simple\1.2\msg-simple-1.2.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\btf\1.3\btf-1.3.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\json-schema-core\1.2.14\json-schema-core-1.2.14.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\uri-template\0.10\uri-template-0.10.jar;C:\Users\ricar\.m2\repository\org\mozilla\rhino\1.7.7.2\rhino-1.7.7.2.jar;C:\Users\ricar\.m2\repository\com\sun\mail\mailapi\1.6.2\mailapi-1.6.2.jar;C:\Users\ricar\.m2\repository\joda-time\joda-time\2.10.5\joda-time-2.10.5.jar;C:\Users\ricar\.m2\repository\com\googlecode\libphonenumber\libphonenumber\8.11.1\libphonenumber-8.11.1.jar;C:\Users\ricar\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\ricar\.m2\repository\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;C:\Users\ricar\.m2\repository\com\google\guava\guava\32.0.1-jre\guava-32.0.1-jre.jar;C:\Users\ricar\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\ricar\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\ricar\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\ricar\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\ricar\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\ricar\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\ricar\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\ricar\.m2\repository\org\wiremock\wiremock-standalone\3.9.1\wiremock-standalone-3.9.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\ricar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.1\cucumber-junit-platform-engine-7.18.1.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-picocontainer\7.18.1\cucumber-picocontainer-7.18.1.jar;C:\Users\ricar\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-junit5\2.21.0\allure-junit5-2.21.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-junit-platform\2.21.0\allure-junit-platform-2.21.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-test-filter\2.21.0\allure-test-filter-2.21.0.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-cucumber7-jvm\2.30.0\allure-cucumber7-jvm-2.30.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-java-commons\2.30.0\allure-java-commons-2.30.0.jar;C:\Users\ricar\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-model\2.30.0\allure-model-2.30.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-rest-assured\2.21.0\allure-rest-assured-2.21.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-attachments\2.21.0\allure-attachments-2.21.0.jar;C:\Users\ricar\.m2\repository\org\freemarker\freemarker\2.3.31\freemarker-2.3.31.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="BR"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-24\bin"/>
+    <property name="sun.java.command" value="C:\Users\ricar\AppData\Local\Temp\surefire130834531101950150\surefirebooter-20260806015230093_3.jar C:\Users\ricar\AppData\Local\Temp\surefire130834531101950150 2026-08-06T01-52-29_805-jvmRun1 surefire-20260806015230093_1tmp surefire_0-20260806015230093_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Automacao\projetodeteste\target\test-classes;C:\Automacao\projetodeteste\target\classes;C:\Users\ricar\.m2\repository\io\rest-assured\rest-assured\5.4.0\rest-assured-5.4.0.jar;C:\Users\ricar\.m2\repository\org\apache\groovy\groovy\4.0.16\groovy-4.0.16.jar;C:\Users\ricar\.m2\repository\org\apache\groovy\groovy-xml\4.0.16\groovy-xml-4.0.16.jar;C:\Users\ricar\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\ricar\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\ricar\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\ricar\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\ricar\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\ricar\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\ricar\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\ricar\.m2\repository\io\rest-assured\json-path\5.4.0\json-path-5.4.0.jar;C:\Users\ricar\.m2\repository\org\apache\groovy\groovy-json\4.0.16\groovy-json-4.0.16.jar;C:\Users\ricar\.m2\repository\io\rest-assured\rest-assured-common\5.4.0\rest-assured-common-5.4.0.jar;C:\Users\ricar\.m2\repository\io\rest-assured\xml-path\5.4.0\xml-path-5.4.0.jar;C:\Users\ricar\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\ricar\.m2\repository\io\rest-assured\json-schema-validator\5.4.0\json-schema-validator-5.4.0.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\json-schema-validator\2.2.14\json-schema-validator-2.2.14.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\jackson-coreutils-equivalence\1.0\jackson-coreutils-equivalence-1.0.jar;C:\Users\ricar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.11.0\jackson-databind-2.11.0.jar;C:\Users\ricar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.11.0\jackson-annotations-2.11.0.jar;C:\Users\ricar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.11.0\jackson-core-2.11.0.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\jackson-coreutils\2.0\jackson-coreutils-2.0.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\msg-simple\1.2\msg-simple-1.2.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\btf\1.3\btf-1.3.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\json-schema-core\1.2.14\json-schema-core-1.2.14.jar;C:\Users\ricar\.m2\repository\com\github\java-json-tools\uri-template\0.10\uri-template-0.10.jar;C:\Users\ricar\.m2\repository\org\mozilla\rhino\1.7.7.2\rhino-1.7.7.2.jar;C:\Users\ricar\.m2\repository\com\sun\mail\mailapi\1.6.2\mailapi-1.6.2.jar;C:\Users\ricar\.m2\repository\joda-time\joda-time\2.10.5\joda-time-2.10.5.jar;C:\Users\ricar\.m2\repository\com\googlecode\libphonenumber\libphonenumber\8.11.1\libphonenumber-8.11.1.jar;C:\Users\ricar\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\ricar\.m2\repository\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;C:\Users\ricar\.m2\repository\com\google\guava\guava\32.0.1-jre\guava-32.0.1-jre.jar;C:\Users\ricar\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\ricar\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\ricar\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\ricar\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\ricar\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\ricar\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\ricar\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\ricar\.m2\repository\org\wiremock\wiremock-standalone\3.9.1\wiremock-standalone-3.9.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\ricar\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\ricar\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\ricar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.1\cucumber-junit-platform-engine-7.18.1.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\ricar\.m2\repository\io\cucumber\cucumber-picocontainer\7.18.1\cucumber-picocontainer-7.18.1.jar;C:\Users\ricar\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-junit5\2.21.0\allure-junit5-2.21.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-junit-platform\2.21.0\allure-junit-platform-2.21.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-test-filter\2.21.0\allure-test-filter-2.21.0.jar;C:\Users\ricar\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-cucumber7-jvm\2.30.0\allure-cucumber7-jvm-2.30.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-java-commons\2.30.0\allure-java-commons-2.30.0.jar;C:\Users\ricar\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-model\2.30.0\allure-model-2.30.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-rest-assured\2.21.0\allure-rest-assured-2.21.0.jar;C:\Users\ricar\.m2\repository\io\qameta\allure\allure-attachments\2.21.0\allure-attachments-2.21.0.jar;C:\Users\ricar\.m2\repository\org\freemarker\freemarker\2.3.31\freemarker-2.3.31.jar;"/>
+    <property name="allure.results.directory" value="C:\Automacao\projetodeteste\target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\ricar"/>
+    <property name="user.language" value="pt"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-24"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Automacao\projetodeteste"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\ricar\AppData\Local\Temp\surefire130834531101950150\surefirebooter-20260806015230093_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.2+12-54"/>
+    <property name="user.name" value="ricar"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\ricar\.m2\repository"/>
+    <property name="javax.xml.xpath.XPathFactory:http://java.sun.com/jaxp/xpath/dom" value="com.sun.org.apache.xpath.internal.jaxp.XPathFactoryImpl"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="jetty.git.hash" value="922f8dc188f7011e60d0361de585fd4ac4d63064"/>
+    <property name="java.io.tmpdir" value="C:\Users\ricar\AppData\Local\Temp\"/>
+    <property name="wiremock.org.eclipse.jetty.http.HttpGenerator.STRICT" value="true"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="cucumber.filter.tags" value=""/>
+    <property name="user.dir" value="C:\Automacao\projetodeteste"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\ricar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\ricar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Users\ricar\AppData\Local\Microsoft\WindowsApps;C:\Users\ricar\AppData\Local\Programs\Microsoft VS Code\bin;c:\Users\ricar\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="24.0.2+12-54"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="javax.xml.transform.TransformerFactory" value="com.sun.org.apache.xalan.internal.xsltc.trax.TransformerFactoryImpl"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="Listar todas as fotos" classname="Gerenciar fotos da API configurada" time="3.872">
+    <system-out><![CDATA[
+@photos @regressao
+Scenario: Listar todas as fotos                                 &amp#27;[90m# features/photos.feature:7&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                               &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu listo todas as fotos&amp#27;[0m                                  &amp#27;[90m# com.example.steps.PhotosSteps.listarFotos()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                               &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m   &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter pelo menos &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m itens&amp#27;[0m                    &amp#27;[90m# com.example.steps.PhotosSteps.validarQuantidadeMinimaDeItens(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma lista nao deve conter IDs duplicados&amp#27;[0m                    &amp#27;[90m# com.example.steps.PhotosSteps.validarIdsUnicos()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve respeitar o schema &amp#27;[0m&amp#27;[32m&amp#27;[1m"photos-list.schema.json"&amp#27;[0m &amp#27;[90m# com.example.steps.PhotosSteps.validarSchema(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Consultar uma foto existente" classname="Gerenciar fotos da API configurada" time="0.392">
+    <system-out><![CDATA[
+@photos @regressao @smoke
+Scenario: Consultar uma foto existente                                                  &amp#27;[90m# features/photos.feature:17&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                                                       &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu consulto a foto de id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                                                       &amp#27;[90m# com.example.steps.PhotosSteps.consultarFotoPorId(int)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                                       &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m                           &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter o id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                                                        &amp#27;[90m# com.example.steps.CommonSteps.validarId(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter o albumId &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                                                   &amp#27;[90m# com.example.steps.PhotosSteps.validarAlbumId(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter o titulo &amp#27;[0m&amp#27;[32m&amp#27;[1m"accusamus beatae ad facilis cum similique qui sunt"&amp#27;[0m &amp#27;[90m# com.example.steps.CommonSteps.validarTitulo(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter URLs validas&amp#27;[0m                                                  &amp#27;[90m# com.example.steps.PhotosSteps.validarUrlsDaFoto()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve respeitar o schema &amp#27;[0m&amp#27;[32m&amp#27;[1m"photo.schema.json"&amp#27;[0m                               &amp#27;[90m# com.example.steps.PhotosSteps.validarSchema(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma foto deve respeitar o modelo tipado&amp#27;[0m                                             &amp#27;[90m# com.example.steps.PhotosSteps.validarModeloDaFoto()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Consultar uma foto inexistente" classname="Gerenciar fotos da API configurada" time="0.119">
+    <system-out><![CDATA[
+@photos @regressao @negative
+Scenario: Consultar uma foto inexistente                      &amp#27;[90m# features/photos.feature:30&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                             &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu consulto a foto de id &amp#27;[0m&amp#27;[32m&amp#27;[1m99999&amp#27;[0m                         &amp#27;[90m# com.example.steps.PhotosSteps.consultarFotoPorId(int)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m                             &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Filtrar fotos por album" classname="Gerenciar fotos da API configurada" time="0.23">
+    <system-out><![CDATA[
+@photos @regressao
+Scenario: Filtrar fotos por album                               &amp#27;[90m# features/photos.feature:36&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                               &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu filtro fotos pelo album &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                             &amp#27;[90m# com.example.steps.PhotosSteps.filtrarFotosPorAlbum(int)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                               &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m   &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter pelo menos &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m itens&amp#27;[0m                    &amp#27;[90m# com.example.steps.PhotosSteps.validarQuantidadeMinimaDeItens(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma lista nao deve conter IDs duplicados&amp#27;[0m                    &amp#27;[90m# com.example.steps.PhotosSteps.validarIdsUnicos()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mtodos os itens devem ter o albumId &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                      &amp#27;[90m# com.example.steps.PhotosSteps.validarAlbumDosItens(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve respeitar o schema &amp#27;[0m&amp#27;[32m&amp#27;[1m"photos-list.schema.json"&amp#27;[0m &amp#27;[90m# com.example.steps.PhotosSteps.validarSchema(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Listar fotos de um album" classname="Gerenciar fotos da API configurada" time="0.179">
+    <system-out><![CDATA[
+@photos @regressao
+Scenario: Listar fotos de um album                              &amp#27;[90m# features/photos.feature:46&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                               &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu listo fotos do album &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                                &amp#27;[90m# com.example.steps.PhotosSteps.listarFotosDoAlbum(int)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                               &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m   &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter pelo menos &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m itens&amp#27;[0m                    &amp#27;[90m# com.example.steps.PhotosSteps.validarQuantidadeMinimaDeItens(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma lista nao deve conter IDs duplicados&amp#27;[0m                    &amp#27;[90m# com.example.steps.PhotosSteps.validarIdsUnicos()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mtodos os itens devem ter o albumId &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                      &amp#27;[90m# com.example.steps.PhotosSteps.validarAlbumDosItens(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve respeitar o schema &amp#27;[0m&amp#27;[32m&amp#27;[1m"photos-list.schema.json"&amp#27;[0m &amp#27;[90m# com.example.steps.PhotosSteps.validarSchema(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Criar uma foto" classname="Gerenciar fotos da API configurada" time="0.232">
+    <system-out><![CDATA[
+@photos @regressao
+Scenario: Criar uma foto                                      &amp#27;[90m# features/photos.feature:56&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                             &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu crio uma foto com o payload &amp#27;[0m&amp#27;[32m&amp#27;[1m"photo-create.json"&amp#27;[0m     &amp#27;[90m# com.example.steps.PhotosSteps.criarFoto(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m201&amp#27;[0m                             &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter o titulo &amp#27;[0m&amp#27;[32m&amp#27;[1m"foto criada"&amp#27;[0m              &amp#27;[90m# com.example.steps.CommonSteps.validarTitulo(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Criar uma foto com JSON malformado" classname="Gerenciar fotos da API configurada" time="1.598">
+    <system-out><![CDATA[
+@photos @regressao @negative
+Scenario: Criar uma foto com JSON malformado                  &amp#27;[90m# features/photos.feature:64&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                             &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu crio uma foto com o payload &amp#27;[0m&amp#27;[32m&amp#27;[1m"photo-invalid.json"&amp#27;[0m    &amp#27;[90m# com.example.steps.PhotosSteps.criarFoto(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m500&amp#27;[0m                             &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Atualizar todos os dados de uma foto" classname="Gerenciar fotos da API configurada" time="0.488">
+    <system-out><![CDATA[
+@photos @regressao
+Scenario: Atualizar todos os dados de uma foto                      &amp#27;[90m# features/photos.feature:70&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                                   &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu atualizo a foto de id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m com o payload &amp#27;[0m&amp#27;[32m&amp#27;[1m"photo-update.json"&amp#27;[0m &amp#27;[90m# com.example.steps.PhotosSteps.atualizarFoto(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                   &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m       &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter o titulo &amp#27;[0m&amp#27;[32m&amp#27;[1m"foto atualizada"&amp#27;[0m                &amp#27;[90m# com.example.steps.CommonSteps.validarTitulo(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Atualizar uma foto inexistente" classname="Gerenciar fotos da API configurada" time="0.65">
+    <system-out><![CDATA[
+@photos @regressao @negative
+Scenario: Atualizar uma foto inexistente                               &amp#27;[90m# features/photos.feature:78&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                                      &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu atualizo a foto de id &amp#27;[0m&amp#27;[32m&amp#27;[1m99999&amp#27;[0m&amp#27;[32m com o payload &amp#27;[0m&amp#27;[32m&amp#27;[1m"photo-empty.json"&amp#27;[0m &amp#27;[90m# com.example.steps.PhotosSteps.atualizarFoto(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m500&amp#27;[0m                                      &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m          &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Atualizar parcialmente uma foto" classname="Gerenciar fotos da API configurada" time="0.257">
+    <system-out><![CDATA[
+@photos @regressao
+Scenario: Atualizar parcialmente uma foto                                       &amp#27;[90m# features/photos.feature:84&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                                               &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu atualizo parcialmente a foto de id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m com o payload &amp#27;[0m&amp#27;[32m&amp#27;[1m"photo-patch.json"&amp#27;[0m &amp#27;[90m# com.example.steps.PhotosSteps.atualizarParcialmenteFoto(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                               &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m                   &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter o titulo &amp#27;[0m&amp#27;[32m&amp#27;[1m"titulo parcial da foto"&amp#27;[0m                     &amp#27;[90m# com.example.steps.CommonSteps.validarTitulo(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Remover uma foto" classname="Gerenciar fotos da API configurada" time="0.24">
+    <system-out><![CDATA[
+@photos @regressao
+Scenario: Remover uma foto                                    &amp#27;[90m# features/photos.feature:91&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                             &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu removo a foto de id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                               &amp#27;[90m# com.example.steps.PhotosSteps.removerFoto(int)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                             &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo tempo de resposta deve respeitar o limite configurado&amp#27;[0m &amp#27;[90m# com.example.steps.CommonSteps.validarTempoDeResposta()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Criar uma publicacao" classname="Gerenciar publicacoes da API configurada" time="0.255">
+    <system-out><![CDATA[
+@posts @regressao
+Scenario: Criar uma publicacao                                     &amp#27;[90m# features/posts.feature:7&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                                  &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu crio uma publicacao com o payload &amp#27;[0m&amp#27;[32m&amp#27;[1m"post-create.json"&amp#27;[0m     &amp#27;[90m# com.example.steps.PostsSteps.criarPublicacao(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m201&amp#27;[0m                                  &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter o titulo &amp#27;[0m&amp#27;[32m&amp#27;[1m"foo"&amp#27;[0m                           &amp#27;[90m# com.example.steps.CommonSteps.validarTitulo(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma publicacao deve respeitar o modelo tipado com titulo &amp#27;[0m&amp#27;[32m&amp#27;[1m"foo"&amp#27;[0m &amp#27;[90m# com.example.steps.PostsSteps.validarModeloDaPublicacao(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Atualizar uma publicacao" classname="Gerenciar publicacoes da API configurada" time="0.587">
+    <system-out><![CDATA[
+@posts @regressao
+Scenario: Atualizar uma publicacao                                               &amp#27;[90m# features/posts.feature:14&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                                                &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu atualizo a publicacao de id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m com o payload &amp#27;[0m&amp#27;[32m&amp#27;[1m"post-update.json"&amp#27;[0m         &amp#27;[90m# com.example.steps.PostsSteps.atualizarPublicacao(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                                &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter o titulo &amp#27;[0m&amp#27;[32m&amp#27;[1m"titulo atualizado"&amp#27;[0m                           &amp#27;[90m# com.example.steps.CommonSteps.validarTitulo(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma publicacao deve respeitar o modelo tipado com titulo &amp#27;[0m&amp#27;[32m&amp#27;[1m"titulo atualizado"&amp#27;[0m &amp#27;[90m# com.example.steps.PostsSteps.validarModeloDaPublicacao(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Remover uma publicacao" classname="Gerenciar publicacoes da API configurada" time="0.204">
+    <system-out><![CDATA[
+@posts @regressao
+Scenario: Remover uma publicacao      &amp#27;[90m# features/posts.feature:21&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m     &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu removo a publicacao de id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m &amp#27;[90m# com.example.steps.PostsSteps.removerPublicacao(int)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m     &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Consultar uma tarefa existente" classname="Consultar tarefas da API configurada" time="0.13">
+    <system-out><![CDATA[
+@todos @smoke
+Scenario: Consultar uma tarefa existente               &amp#27;[90m# features/todos.feature:7&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mque a API esta disponivel&amp#27;[0m                      &amp#27;[90m# com.example.steps.CommonSteps.apiDisponivel()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32meu consulto a tarefa de id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                    &amp#27;[90m# com.example.steps.TodosSteps.consultarTarefa(int)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mo status code deve ser &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                      &amp#27;[90m# com.example.steps.CommonSteps.validarStatusCode(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mo corpo deve conter o id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                       &amp#27;[90m# com.example.steps.CommonSteps.validarId(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma tarefa deve respeitar o modelo tipado com id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m &amp#27;[90m# com.example.steps.TodosSteps.validarModeloDaTarefa(int)&amp#27;[0m
+]]></system-out>
+  </testcase>
+</testsuite>

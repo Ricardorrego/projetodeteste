@@ -1,0 +1,1 @@
+Tentativa 2 retornou HTTP 500; nova tentativa imediata.

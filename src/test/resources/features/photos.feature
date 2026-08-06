@@ -1,13 +1,14 @@
 @photos @regressao
-Feature: Gerenciar fotos da API publica
+Feature: Gerenciar fotos da API configurada
   Como usuario da API
-  Quero consultar e manipular fotos
+  Quero consultar e manipular fotos na API configurada
   Para validar todos os fluxos disponiveis do recurso photos
 
   Scenario: Listar todas as fotos
     Given que a API esta disponivel
-    When eu faco uma requisicao GET para "/photos"
+    When eu listo todas as fotos
     Then o status code deve ser 200
+    And o tempo de resposta deve respeitar o limite configurado
     And o corpo deve conter pelo menos 1 itens
     And a lista nao deve conter IDs duplicados
     And o corpo deve respeitar o schema "photos-list.schema.json"
@@ -15,24 +16,28 @@ Feature: Gerenciar fotos da API publica
   @smoke
   Scenario: Consultar uma foto existente
     Given que a API esta disponivel
-    When eu faco uma requisicao GET para "/photos/1"
+    When eu consulto a foto de id 1
     Then o status code deve ser 200
+    And o tempo de resposta deve respeitar o limite configurado
     And o corpo deve conter o id 1
     And o corpo deve conter o albumId 1
     And o corpo deve conter o titulo "accusamus beatae ad facilis cum similique qui sunt"
     And o corpo deve conter URLs validas
     And o corpo deve respeitar o schema "photo.schema.json"
+    And a foto deve respeitar o modelo tipado
 
   @negative
   Scenario: Consultar uma foto inexistente
     Given que a API esta disponivel
-    When eu faco uma requisicao GET para "/photos/99999"
+    When eu consulto a foto de id 99999
     Then o status code deve ser 404
+    And o tempo de resposta deve respeitar o limite configurado
 
   Scenario: Filtrar fotos por album
     Given que a API esta disponivel
-    When eu faco uma requisicao GET para "/photos?albumId=1"
+    When eu filtro fotos pelo album 1
     Then o status code deve ser 200
+    And o tempo de resposta deve respeitar o limite configurado
     And o corpo deve conter pelo menos 1 itens
     And a lista nao deve conter IDs duplicados
     And todos os itens devem ter o albumId 1
@@ -40,8 +45,9 @@ Feature: Gerenciar fotos da API publica
 
   Scenario: Listar fotos de um album
     Given que a API esta disponivel
-    When eu faco uma requisicao GET para "/albums/1/photos"
+    When eu listo fotos do album 1
     Then o status code deve ser 200
+    And o tempo de resposta deve respeitar o limite configurado
     And o corpo deve conter pelo menos 1 itens
     And a lista nao deve conter IDs duplicados
     And todos os itens devem ter o albumId 1
@@ -49,63 +55,41 @@ Feature: Gerenciar fotos da API publica
 
   Scenario: Criar uma foto
     Given que a API esta disponivel
-    When eu faco uma requisicao POST para "/photos" com o corpo:
-      """
-      {
-        "albumId": 1,
-        "title": "foto criada",
-        "url": "https://example.com/foto-criada.jpg",
-        "thumbnailUrl": "https://example.com/foto-criada-miniatura.jpg"
-      }
-      """
+    When eu crio uma foto com o payload "photo-create.json"
     Then o status code deve ser 201
+    And o tempo de resposta deve respeitar o limite configurado
     And o corpo deve conter o titulo "foto criada"
 
   @negative
   Scenario: Criar uma foto com JSON malformado
     Given que a API esta disponivel
-    When eu faco uma requisicao POST para "/photos" com o corpo:
-      """
-      {
-      """
+    When eu crio uma foto com o payload "photo-invalid.json"
     Then o status code deve ser 500
+    And o tempo de resposta deve respeitar o limite configurado
 
   Scenario: Atualizar todos os dados de uma foto
     Given que a API esta disponivel
-    When eu faco uma requisicao PUT para "/photos/1" com o corpo:
-      """
-      {
-        "albumId": 1,
-        "id": 1,
-        "title": "foto atualizada",
-        "url": "https://example.com/foto-atualizada.jpg",
-        "thumbnailUrl": "https://example.com/foto-atualizada-miniatura.jpg"
-      }
-      """
+    When eu atualizo a foto de id 1 com o payload "photo-update.json"
     Then o status code deve ser 200
+    And o tempo de resposta deve respeitar o limite configurado
     And o corpo deve conter o titulo "foto atualizada"
 
   @negative
   Scenario: Atualizar uma foto inexistente
     Given que a API esta disponivel
-    When eu faco uma requisicao PUT para "/photos/99999" com o corpo:
-      """
-      {}
-      """
+    When eu atualizo a foto de id 99999 com o payload "photo-empty.json"
     Then o status code deve ser 500
+    And o tempo de resposta deve respeitar o limite configurado
 
   Scenario: Atualizar parcialmente uma foto
     Given que a API esta disponivel
-    When eu faco uma requisicao PATCH para "/photos/1" com o corpo:
-      """
-      {
-        "title": "titulo parcial da foto"
-      }
-      """
+    When eu atualizo parcialmente a foto de id 1 com o payload "photo-patch.json"
     Then o status code deve ser 200
+    And o tempo de resposta deve respeitar o limite configurado
     And o corpo deve conter o titulo "titulo parcial da foto"
 
   Scenario: Remover uma foto
     Given que a API esta disponivel
-    When eu faco uma requisicao DELETE para "/photos/1"
+    When eu removo a foto de id 1
     Then o status code deve ser 200
+    And o tempo de resposta deve respeitar o limite configurado

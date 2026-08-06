@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "required": ["albumId", "id", "title", "url", "thumbnailUrl"],
+  "properties": {
+    "albumId": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https?://.+"
+    },
+    "thumbnailUrl": {
+      "type": "string",
+      "pattern": "^https?://.+"
+    }
+  }
+}

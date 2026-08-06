@@ -1,0 +1,5 @@
+Status: 201
+Tempo da resposta: 182 ms
+Tempo total: 203 ms
+Tentativas: 1
+Payload: photo-create.json

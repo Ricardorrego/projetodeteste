@@ -1,0 +1,5 @@
+Status: 500
+Tempo da resposta: 402 ms
+Tempo total: 1563 ms
+Tentativas: 3
+Payload: photo-invalid.json

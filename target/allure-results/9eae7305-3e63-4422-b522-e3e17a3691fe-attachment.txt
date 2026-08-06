@@ -1,0 +1,5 @@
+Status: 200
+Tempo da resposta: 402 ms
+Tempo total: 426 ms
+Tentativas: 1
+Payload: photo-update.json

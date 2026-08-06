@@ -1,0 +1,5 @@
+Status: 500
+Tempo da resposta: 194 ms
+Tempo total: 856 ms
+Tentativas: 3
+Payload: photo-empty.json

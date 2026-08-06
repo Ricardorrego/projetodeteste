@@ -1,0 +1,5 @@
+Status: 200
+Tempo da resposta: 189 ms
+Tempo total: 212 ms
+Tentativas: 1
+Payload: photo-patch.json

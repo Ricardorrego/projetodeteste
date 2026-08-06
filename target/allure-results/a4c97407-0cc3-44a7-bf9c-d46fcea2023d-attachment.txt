@@ -1,0 +1,1 @@
+Tempo de resposta: 493 ms%nLimite configurado: 3000 ms

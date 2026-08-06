@@ -1,0 +1,5 @@
+Status: 200
+Tempo da resposta: 175 ms
+Tempo total: 190 ms
+Tentativas: 1
+Payload: Nao aplicavel

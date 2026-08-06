@@ -5,11 +5,14 @@ Este projeto é um modelo mínimo para escrever e executar testes de API em Java
 ## Estrutura
 
 - [pom.xml](pom.xml): configuração do Maven com as dependências do RestAssured, JUnit 5 e Cucumber.
-- [src/test/resources/api.properties](src/test/resources/api.properties): URL base da API testada.
+- [src/test/resources/api.properties](src/test/resources/api.properties): URL, timeout, retries e limite de tempo da API configurada.
 - [src/test/resources/features/todos.feature](src/test/resources/features/todos.feature): cenários do recurso `todos`.
 - [src/test/resources/features/posts.feature](src/test/resources/features/posts.feature): cenários do recurso `posts`.
 - [src/test/resources/features/photos.feature](src/test/resources/features/photos.feature): cenários do recurso `photos`.
-- [src/test/java/com/example/steps/ApiSteps.java](src/test/java/com/example/steps/ApiSteps.java): passos do Cucumber.
+- [src/test/java/com/example/client/ApiClient.java](src/test/java/com/example/client/ApiClient.java): cliente HTTP genérico da API.
+- [src/test/java/com/example/context/ScenarioContext.java](src/test/java/com/example/context/ScenarioContext.java): estado isolado por cenário Cucumber.
+- [src/test/java/com/example/assertions/ResponseAssertions.java](src/test/java/com/example/assertions/ResponseAssertions.java): validações reutilizáveis de resposta.
+- [src/test/java/com/example/steps](src/test/java/com/example/steps): passos comuns e específicos de cada recurso.
 - [src/test/java/com/example/CucumberTest.java](src/test/java/com/example/CucumberTest.java): suíte JUnit para executar os cenários.
 
 ## Requisitos
